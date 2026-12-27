@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://junhao-319.github.io/perplexity-image-video-search-cost-calculator/sitemap.xml
